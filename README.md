@@ -18,11 +18,10 @@
 </table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>full-stack engineer · TypeScript · JavaScript · CSS</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>16 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>304 contributions · 69 active days</p></td>
 </tr>
