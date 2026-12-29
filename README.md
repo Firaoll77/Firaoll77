@@ -1,72 +1,28 @@
-<p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=firaoll77"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Firasync GitHub proof metrics" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=firaoll77&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=firaoll77&mode=dark&v=2026-11-11" width="100%" alt="Firasync's repositories as a metro map, one line per language" />
 </picture></a>
-</p>
 
-<h2>Selected work</h2>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&repos=firaoll77%2FClinic_Management-System%2Cfiraoll77%2FDaily_bible_verse%2Cfiraoll77%2FEastern-Hararghe_Weather_prediction%2Cfiraoll77%2FBuraclipz&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&repos=firaoll77%2FClinic_Management-System%2Cfiraoll77%2FDaily_bible_verse%2Cfiraoll77%2FEastern-Hararghe_Weather_prediction%2Cfiraoll77%2FBuraclipz&v=recruiter-projects-1&mode=dark" width="100%" alt="Firasync selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=firaoll77&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=firaoll77&mode=dark&v=2026-11-11" width="100%" alt="About Firasync: Open-source maintainer" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Firaoll77/Clinic_Management-System">Clinic_Management-System</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/Firaoll77/Clinic_Management-System">Read the repository →</a></p>
-</td>
-</tr>
-</table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Firaoll77/Daily_bible_verse">Daily_bible_verse</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Firaoll77/Eastern-Hararghe_Weather_prediction">Eastern-Hararghe_Weather_prediction</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Firaoll77/Buraclipz">Buraclipz</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+<a href="https://github.com/Firaoll77/Clinic_Management-System"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=0&r=Clinic_Management-System&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=0&r=Clinic_Management-System&mode=dark&v=2026-11-11" width="49%" alt="Clinic_Management-System: " /></picture></a> <a href="https://github.com/Firaoll77/Daily_bible_verse"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=1&r=Daily_bible_verse&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=1&r=Daily_bible_verse&mode=dark&v=2026-11-11" width="49%" alt="Daily_bible_verse: " /></picture></a>
+<a href="https://github.com/Firaoll77/Eastern-Hararghe_Weather_prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=2&r=Eastern-Hararghe_Weather_prediction&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=2&r=Eastern-Hararghe_Weather_prediction&mode=dark&v=2026-11-11" width="49%" alt="Eastern-Hararghe_Weather_prediction: " /></picture></a> <a href="https://github.com/Firaoll77/Buraclipz"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=3&r=Buraclipz&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=firaoll77&i=3&r=Buraclipz&mode=dark&v=2026-11-11" width="49%" alt="Buraclipz: " /></picture></a>
 
-<h2>Technical toolkit</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Firasync technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=firaoll77&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=firaoll77&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, JavaScript, CSS, Python, PHP, Procfile" />
 </picture>
-</p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>83% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=firaoll77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161107983%3Fu%3Dd62ebd08d6aa42ea45272b3dbe583151fc1d07b1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Firasync contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=firaoll77&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=firaoll77&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
-</p>
 
-<hr />
+<a href="https://github.com/firaoll77">GitHub</a> · <a href="https://firaol-bayisa.vercel.app/">Website</a>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/firaoll77">GitHub</a><br /><a href="https://firaol-bayisa.vercel.app/">Website</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Firasync · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=firaoll77">GitSkins</a></sub></p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=firaoll77">GitSkins</a></sub>
